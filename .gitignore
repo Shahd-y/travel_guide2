@@ -1,0 +1,15 @@
+# Flutter/Dart/Pub specific
+.dart_tool/
+.packages
+build/
+.pub/
+
+# IDE specific
+.idea/
+*.iml
+.vscode/
+
+# Android specific
+android/.gradle/
+android/local.properties
+android/.idea/
